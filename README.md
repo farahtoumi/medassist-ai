@@ -149,7 +149,7 @@ medassist-ai/
 │   └── kaggle/           # dataset Kaggle (téléchargé par download_dataset.py) + traductions
 ├── models/               # modèle entraîné, métriques, figures (créés par train_symptoms.py)
 ├── tests/                # tests automatisés (pytest)
-└── docs/                 # documentation technique, déploiement, préparation de soutenance
+└── docs/                 # documentation technique, déploiement, évaluation du RAG
 ```
 
 Plus de détails : [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
