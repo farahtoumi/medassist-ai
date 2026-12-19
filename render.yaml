@@ -1,0 +1,36 @@
+# Render Blueprint : New + → Blueprint → choisir ce dépôt GitHub.
+# Crée deux services web gratuits (API + interface) à partir du Dockerfile.
+# Qdrant tourne en mode embarqué dans l'API (l'index est reconstruit à chaque démarrage).
+# Pour Qdrant Cloud, renseigner QDRANT_URL et QDRANT_API_KEY sur le service API.
+services:
+  - type: web
+    name: medassist-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATASET            # demo ou kaggle (téléchargé automatiquement pendant la construction)
+        value: kaggle
+      - key: INCLUDE_MEDQUAD    # 0 : MedQuAD demande ~ 500 Mo de RAM, plus que l'offre gratuite (512 Mo)
+        value: "0"
+      - key: LLM_PROVIDER       # none, groq, openai
+        value: none
+      - key: GROQ_API_KEY
+        sync: false
+      - key: API_KEY            # protège l'API ; mettre la même valeur côté interface
+        generateValue: true
+      - key: QDRANT_URL
+        sync: false
+      - key: QDRANT_API_KEY
+        sync: false
+
+  - type: web
+    name: medassist-ui
+    runtime: docker
+    plan: free
+    dockerCommand: sh -c "streamlit run ui/Accueil.py --server.port $PORT --server.address 0.0.0.0"
+    envVars:
+      - key: API_URL            # adresse publique de l'API, ex. https://medassist-api.onrender.com
+        sync: false
+      - key: API_KEY            # copier la valeur générée pour medassist-api
+        sync: false

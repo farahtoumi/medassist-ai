@@ -1,0 +1,10 @@
+.git
+.env
+.venv
+venv
+__pycache__
+qdrant_data
+models
+data/processed
+data/usage.db
+.pytest_cache
