@@ -1,0 +1,30 @@
+# --- API ---
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.7
+python-dotenv>=1.0
+
+# --- Module 1 : RAG ---
+langchain-core>=0.3
+langchain-openai>=0.2        # OpenAI, Groq et Ollama passent tous par l'API compatible OpenAI
+qdrant-client>=1.12
+
+# --- Module 2 : Machine learning ---
+scikit-learn>=1.5
+shap>=0.46
+pandas>=2.2
+numpy>=1.26
+joblib>=1.4
+matplotlib>=3.8
+
+# --- Module 4 : Interface, dashboard, PDF ---
+streamlit>=1.40
+plotly>=5.22
+requests>=2.32
+fpdf2>=2.8
+uharfbuzz>=0.39              # mise en forme de l'arabe dans les PDF
+
+# --- Tests ---
+pytest>=8.0
+httpx>=0.27

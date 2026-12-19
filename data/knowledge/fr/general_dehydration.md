@@ -1,0 +1,3 @@
+# Déshydratation et réhydratation orale
+
+La déshydratation survient quand le corps perd plus d'eau qu'il n'en reçoit, par exemple avec une diarrhée, des vomissements ou de la fièvre. Les signes sont la soif, la bouche sèche, des urines foncées et rares, des vertiges et de la fatigue. Le soluté de réhydratation orale (SRO), recommandé par l'OMS, remplace l'eau et les sels mieux que l'eau seule ; il se boit par petites gorgées fréquentes. Les enfants, les personnes âgées et les femmes enceintes sont plus à risque. Consultez en urgence si la personne est somnolente, n'urine plus depuis plusieurs heures ou ne garde pas les liquides.

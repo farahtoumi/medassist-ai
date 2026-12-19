@@ -1,0 +1,10 @@
+<!-- Label Studio : Settings > Labeling Interface > Code, puis coller ce bloc. -->
+<View>
+  <Header value="Annoter les maladies, symptômes et médicaments / Annotate diseases, symptoms, drugs"/>
+  <Labels name="label" toName="text">
+    <Label value="DISEASE" background="#D9824A"/>
+    <Label value="SYMPTOM" background="#3F6198"/>
+    <Label value="DRUG" background="#5E8C6A"/>
+  </Labels>
+  <Text name="text" value="$text"/>
+</View>

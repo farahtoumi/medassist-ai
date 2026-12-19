@@ -1,0 +1,30 @@
+{"id": 1, "lang": "fr", "text": "Patient de 45 ans, fièvre élevée et toux depuis trois jours, suspicion de pneumonie.", "label": [[19, 32, "SYMPTOM"], [36, 40, "SYMPTOM"], [74, 83, "DISEASE"]]}
+{"id": 2, "lang": "fr", "text": "La patiente se plaint de brûlures en urinant ; on prescrit de l'amoxicilline après ECBU.", "label": [[25, 44, "SYMPTOM"], [64, 76, "DRUG"]]}
+{"id": 3, "lang": "fr", "text": "Diabète de type 2 connu, traité par metformine, soif excessive ces derniers jours.", "label": [[0, 17, "DISEASE"], [36, 46, "DRUG"], [48, 62, "SYMPTOM"]]}
+{"id": 4, "lang": "fr", "text": "Crise d'asthme avec sifflement respiratoire, soulagée par le salbutamol.", "label": [[8, 14, "DISEASE"], [20, 43, "SYMPTOM"], [61, 71, "DRUG"]]}
+{"id": 5, "lang": "fr", "text": "Enfant avec diarrhée et vomissements, risque de déshydratation, SRO conseillé.", "label": [[12, 20, "SYMPTOM"], [24, 36, "SYMPTOM"], [48, 62, "SYMPTOM"], [64, 67, "DRUG"]]}
+{"id": 6, "lang": "fr", "text": "Maux de tête pulsatiles et nausées, tableau compatible avec une migraine.", "label": [[0, 12, "SYMPTOM"], [27, 34, "SYMPTOM"], [64, 72, "DISEASE"]]}
+{"id": 7, "lang": "fr", "text": "Grippe probable : frissons, douleurs musculaires et fatigue ; paracétamol si besoin.", "label": [[0, 6, "DISEASE"], [18, 26, "SYMPTOM"], [28, 48, "SYMPTOM"], [52, 59, "SYMPTOM"], [62, 73, "DRUG"]]}
+{"id": 8, "lang": "fr", "text": "Hypertension artérielle mal contrôlée, vertiges et vision floue.", "label": [[0, 23, "DISEASE"], [39, 47, "SYMPTOM"], [51, 63, "SYMPTOM"]]}
+{"id": 9, "lang": "fr", "text": "Peau jaune et urines foncées après un voyage, on recherche une hépatite A.", "label": [[0, 10, "SYMPTOM"], [14, 28, "SYMPTOM"], [63, 73, "DISEASE"]]}
+{"id": 10, "lang": "fr", "text": "Démangeaisons et peau sèche aux plis des coudes, eczéma probable.", "label": [[0, 13, "SYMPTOM"], [17, 27, "SYMPTOM"], [49, 55, "DISEASE"]]}
+{"id": 11, "lang": "en", "text": "Fever, chills and sweating after a trip to Africa; malaria must be ruled out.", "label": [[0, 5, "SYMPTOM"], [7, 13, "SYMPTOM"], [18, 26, "SYMPTOM"], [51, 58, "DISEASE"]]}
+{"id": 12, "lang": "en", "text": "The patient reports sneezing and watery eyes every spring, consistent with allergic rhinitis.", "label": [[20, 28, "SYMPTOM"], [33, 44, "SYMPTOM"], [75, 92, "DISEASE"]]}
+{"id": 13, "lang": "en", "text": "Persistent fatigue and pale skin; blood test shows iron-deficiency anemia.", "label": [[11, 18, "SYMPTOM"], [23, 32, "SYMPTOM"], [51, 73, "DISEASE"]]}
+{"id": 14, "lang": "en", "text": "Loss of smell and cough for two days, COVID-19 test requested.", "label": [[0, 13, "SYMPTOM"], [18, 23, "SYMPTOM"], [38, 46, "DISEASE"]]}
+{"id": 15, "lang": "en", "text": "High fever with joint pain and skin rash, dengue suspected; avoid ibuprofen.", "label": [[0, 10, "SYMPTOM"], [16, 26, "SYMPTOM"], [31, 40, "SYMPTOM"], [42, 48, "DISEASE"], [66, 75, "DRUG"]]}
+{"id": 16, "lang": "en", "text": "Burning urination and frequent urination, urinary tract infection treated with antibiotics.", "label": [[0, 17, "SYMPTOM"], [22, 40, "SYMPTOM"], [42, 65, "DISEASE"], [79, 90, "DRUG"]]}
+{"id": 17, "lang": "en", "text": "Shortness of breath and wheezing at night, asthma controlled with salbutamol.", "label": [[0, 19, "SYMPTOM"], [24, 32, "SYMPTOM"], [43, 49, "DISEASE"], [66, 76, "DRUG"]]}
+{"id": 18, "lang": "en", "text": "Headache and dizziness, blood pressure 165/100, hypertension confirmed.", "label": [[0, 8, "SYMPTOM"], [13, 22, "SYMPTOM"], [48, 60, "DISEASE"]]}
+{"id": 19, "lang": "en", "text": "Abdominal pain and high fever for a week, typhoid fever is possible.", "label": [[0, 14, "SYMPTOM"], [19, 29, "SYMPTOM"], [42, 55, "DISEASE"]]}
+{"id": 20, "lang": "en", "text": "Type 2 diabetes managed with metformin and insulin.", "label": [[0, 15, "DISEASE"], [29, 38, "DRUG"], [43, 50, "DRUG"]]}
+{"id": 21, "lang": "ar", "text": "مريض يعاني من حمى شديدة وسعال منذ ثلاثة أيام مع اشتباه في الالتهاب الرئوي.", "label": [[14, 23, "SYMPTOM"], [25, 29, "SYMPTOM"], [58, 73, "DISEASE"]]}
+{"id": 22, "lang": "ar", "text": "تشكو المريضة من حرقة عند التبول وتم وصف أموكسيسيلين.", "label": [[16, 31, "SYMPTOM"], [40, 51, "DRUG"]]}
+{"id": 23, "lang": "ar", "text": "صداع وغثيان وحساسية للضوء، الأعراض متوافقة مع الشقيقة.", "label": [[0, 4, "SYMPTOM"], [6, 11, "SYMPTOM"], [13, 25, "SYMPTOM"], [46, 53, "DISEASE"]]}
+{"id": 24, "lang": "ar", "text": "طفل يعاني من إسهال وتقيؤ مع خطر الجفاف.", "label": [[13, 18, "SYMPTOM"], [20, 24, "SYMPTOM"]]}
+{"id": 25, "lang": "ar", "text": "مريض السكري من النوع الثاني يتناول ميتفورمين ويشكو من عطش شديد.", "label": [[5, 27, "DISEASE"], [35, 44, "DRUG"], [54, 62, "SYMPTOM"]]}
+{"id": 26, "lang": "ar", "text": "نوبة ربو مع ضيق التنفس تحسنت بعد سالبوتامول.", "label": [[12, 22, "SYMPTOM"], [33, 43, "DRUG"]]}
+{"id": 27, "lang": "ar", "text": "حمى وقشعريرة وتعرق بعد السفر، يجب استبعاد الملاريا.", "label": [[0, 3, "SYMPTOM"], [5, 12, "SYMPTOM"], [14, 18, "SYMPTOM"], [42, 50, "DISEASE"]]}
+{"id": 28, "lang": "ar", "text": "اصفرار الجلد وبول داكن، يشتبه في التهاب الكبد أ.", "label": [[0, 12, "SYMPTOM"], [14, 22, "SYMPTOM"], [33, 47, "DISEASE"]]}
+{"id": 29, "lang": "ar", "text": "تعب وشحوب البشرة بسبب فقر الدم، ينصح بالحديد بعد استشارة الطبيب.", "label": [[0, 3, "SYMPTOM"], [5, 16, "SYMPTOM"], [22, 30, "DISEASE"], [38, 44, "DRUG"]]}
+{"id": 30, "lang": "ar", "text": "صداع ودوخة مع ارتفاع ضغط الدم، يتناول المريض الأسبرين بدون وصفة.", "label": [[0, 4, "SYMPTOM"], [6, 10, "SYMPTOM"], [14, 29, "DISEASE"], [45, 53, "DRUG"]]}

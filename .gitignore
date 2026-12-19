@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+qdrant_data/
+data/processed/
+data/usage.db
+data/kaggle/*.csv
+models/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+data/medquad/
+data/eval/

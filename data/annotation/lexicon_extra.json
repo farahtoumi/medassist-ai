@@ -1,0 +1,28 @@
+{
+  "_comment": "Formes supplémentaires pour la pré-annotation (en plus des noms du catalogue). Étiquettes : DISEASE, SYMPTOM, DRUG.",
+  "DRUG": [
+    "paracétamol", "paracetamol", "acetaminophen", "باراسيتامول",
+    "ibuprofène", "ibuprofen", "إيبوبروفين",
+    "aspirine", "aspirin", "الأسبرين", "أسبرين",
+    "amoxicilline", "amoxicillin", "أموكسيسيلين",
+    "metformine", "metformin", "ميتفورمين",
+    "insuline", "insulin", "الأنسولين", "أنسولين",
+    "salbutamol", "سالبوتامول",
+    "oméprazole", "omeprazole", "أوميبرازول",
+    "antibiotiques", "antibiotique", "antibiotics", "antibiotic", "المضادات الحيوية", "مضاد حيوي",
+    "antihistaminiques", "antihistamines", "مضادات الهيستامين",
+    "SRO", "ORS", "soluté de réhydratation orale", "oral rehydration solution", "محلول الإماهة الفموي",
+    "fer", "iron", "الحديد"
+  ],
+  "DISEASE": [
+    "grippe", "flu", "influenza", "COVID-19", "covid", "pneumonie", "pneumonia", "asthme", "asthma", "الربو",
+    "gastro-entérite", "gastroenteritis", "infection urinaire", "urinary tract infection",
+    "migraine", "الشقيقة", "hypertension", "hypertension artérielle", "ارتفاع ضغط الدم",
+    "diabète", "diabète de type 2", "type 2 diabetes", "diabetes", "السكري", "السكري من النوع الثاني",
+    "rhinite allergique", "allergic rhinitis", "paludisme", "malaria", "الملاريا",
+    "fièvre typhoïde", "typhoïde", "typhoid fever", "typhoid", "حمى التيفوئيد",
+    "dengue", "حمى الضنك", "anémie", "anemia", "iron-deficiency anemia", "anémie ferriprive", "فقر الدم",
+    "hépatite A", "hepatitis A", "التهاب الكبد أ", "eczéma", "eczema", "الإكزيما",
+    "rhume", "common cold", "نزلة البرد", "الالتهاب الرئوي", "méningite", "meningitis"
+  ]
+}

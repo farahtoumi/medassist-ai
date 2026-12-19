@@ -1,0 +1,30 @@
+{"id": 1, "lang": "fr", "text": "Patient de 45 ans, fièvre élevée et toux depuis trois jours, suspicion de pneumonie."}
+{"id": 2, "lang": "fr", "text": "La patiente se plaint de brûlures en urinant ; on prescrit de l'amoxicilline après ECBU."}
+{"id": 3, "lang": "fr", "text": "Diabète de type 2 connu, traité par metformine, soif excessive ces derniers jours."}
+{"id": 4, "lang": "fr", "text": "Crise d'asthme avec sifflement respiratoire, soulagée par le salbutamol."}
+{"id": 5, "lang": "fr", "text": "Enfant avec diarrhée et vomissements, risque de déshydratation, SRO conseillé."}
+{"id": 6, "lang": "fr", "text": "Maux de tête pulsatiles et nausées, tableau compatible avec une migraine."}
+{"id": 7, "lang": "fr", "text": "Grippe probable : frissons, douleurs musculaires et fatigue ; paracétamol si besoin."}
+{"id": 8, "lang": "fr", "text": "Hypertension artérielle mal contrôlée, vertiges et vision floue."}
+{"id": 9, "lang": "fr", "text": "Peau jaune et urines foncées après un voyage, on recherche une hépatite A."}
+{"id": 10, "lang": "fr", "text": "Démangeaisons et peau sèche aux plis des coudes, eczéma probable."}
+{"id": 11, "lang": "en", "text": "Fever, chills and sweating after a trip to Africa; malaria must be ruled out."}
+{"id": 12, "lang": "en", "text": "The patient reports sneezing and watery eyes every spring, consistent with allergic rhinitis."}
+{"id": 13, "lang": "en", "text": "Persistent fatigue and pale skin; blood test shows iron-deficiency anemia."}
+{"id": 14, "lang": "en", "text": "Loss of smell and cough for two days, COVID-19 test requested."}
+{"id": 15, "lang": "en", "text": "High fever with joint pain and skin rash, dengue suspected; avoid ibuprofen."}
+{"id": 16, "lang": "en", "text": "Burning urination and frequent urination, urinary tract infection treated with antibiotics."}
+{"id": 17, "lang": "en", "text": "Shortness of breath and wheezing at night, asthma controlled with salbutamol."}
+{"id": 18, "lang": "en", "text": "Headache and dizziness, blood pressure 165/100, hypertension confirmed."}
+{"id": 19, "lang": "en", "text": "Abdominal pain and high fever for a week, typhoid fever is possible."}
+{"id": 20, "lang": "en", "text": "Type 2 diabetes managed with metformin and insulin."}
+{"id": 21, "lang": "ar", "text": "مريض يعاني من حمى شديدة وسعال منذ ثلاثة أيام مع اشتباه في الالتهاب الرئوي."}
+{"id": 22, "lang": "ar", "text": "تشكو المريضة من حرقة عند التبول وتم وصف أموكسيسيلين."}
+{"id": 23, "lang": "ar", "text": "صداع وغثيان وحساسية للضوء، الأعراض متوافقة مع الشقيقة."}
+{"id": 24, "lang": "ar", "text": "طفل يعاني من إسهال وتقيؤ مع خطر الجفاف."}
+{"id": 25, "lang": "ar", "text": "مريض السكري من النوع الثاني يتناول ميتفورمين ويشكو من عطش شديد."}
+{"id": 26, "lang": "ar", "text": "نوبة ربو مع ضيق التنفس تحسنت بعد سالبوتامول."}
+{"id": 27, "lang": "ar", "text": "حمى وقشعريرة وتعرق بعد السفر، يجب استبعاد الملاريا."}
+{"id": 28, "lang": "ar", "text": "اصفرار الجلد وبول داكن، يشتبه في التهاب الكبد أ."}
+{"id": 29, "lang": "ar", "text": "تعب وشحوب البشرة بسبب فقر الدم، ينصح بالحديد بعد استشارة الطبيب."}
+{"id": 30, "lang": "ar", "text": "صداع ودوخة مع ارتفاع ضغط الدم، يتناول المريض الأسبرين بدون وصفة."}

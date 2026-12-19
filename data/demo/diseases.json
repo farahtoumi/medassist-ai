@@ -1,0 +1,274 @@
+[
+  {
+    "id": "common_cold", "icd10": "J00", "urgency": "low",
+    "name": {"en": "Common cold", "fr": "Rhume", "ar": "نزلة البرد"},
+    "description": {
+      "en": "A mild viral infection of the nose and throat. It usually goes away on its own within 7 to 10 days.",
+      "fr": "Infection virale bénigne du nez et de la gorge. Elle guérit en général seule en 7 à 10 jours.",
+      "ar": "عدوى فيروسية خفيفة تصيب الأنف والحلق. تزول عادة من تلقاء نفسها خلال 7 إلى 10 أيام."
+    },
+    "symptoms": {"runny_nose": 0.9, "sneezing": 0.8, "congestion": 0.8, "sore_throat": 0.7, "cough": 0.6, "mild_fever": 0.3, "headache": 0.4, "fatigue": 0.3},
+    "precautions": {
+      "en": ["Rest and drink plenty of fluids", "Rinse the nose with saline water", "Wash your hands often", "See a doctor if symptoms last more than 10 days"],
+      "fr": ["Se reposer et boire beaucoup d'eau", "Laver le nez au sérum physiologique", "Se laver souvent les mains", "Consulter si les symptômes durent plus de 10 jours"],
+      "ar": ["الراحة وشرب الكثير من السوائل", "غسل الأنف بالمحلول الملحي", "غسل اليدين باستمرار", "استشارة الطبيب إذا استمرت الأعراض أكثر من 10 أيام"]
+    },
+    "specialist": {"en": "General practitioner", "fr": "Médecin généraliste", "ar": "طبيب عام"}
+  },
+  {
+    "id": "influenza", "icd10": "J11", "urgency": "medium",
+    "name": {"en": "Influenza (flu)", "fr": "Grippe", "ar": "الإنفلونزا"},
+    "description": {
+      "en": "A contagious respiratory infection caused by influenza viruses. It starts suddenly with high fever and body aches.",
+      "fr": "Infection respiratoire contagieuse due aux virus influenza. Elle commence brutalement avec une forte fièvre et des courbatures.",
+      "ar": "عدوى تنفسية معدية تسببها فيروسات الإنفلونزا. تبدأ فجأة بحمى شديدة وآلام في الجسم."
+    },
+    "symptoms": {"high_fever": 0.85, "chills": 0.7, "muscle_pain": 0.85, "fatigue": 0.9, "headache": 0.7, "cough": 0.75, "sore_throat": 0.5, "runny_nose": 0.3},
+    "precautions": {
+      "en": ["Rest at home and avoid contact with others", "Drink plenty of fluids", "Paracetamol can relieve fever (follow the leaflet)", "Annual vaccination for people at risk"],
+      "fr": ["Rester au repos à la maison et limiter les contacts", "Bien s'hydrater", "Le paracétamol peut soulager la fièvre (respecter la notice)", "Vaccination annuelle pour les personnes à risque"],
+      "ar": ["الراحة في المنزل وتجنب مخالطة الآخرين", "شرب الكثير من السوائل", "يمكن للباراسيتامول تخفيف الحمى (مع احترام النشرة)", "التطعيم السنوي للأشخاص المعرضين للخطر"]
+    },
+    "specialist": {"en": "General practitioner", "fr": "Médecin généraliste", "ar": "طبيب عام"}
+  },
+  {
+    "id": "covid19", "icd10": "U07.1", "urgency": "medium",
+    "name": {"en": "COVID-19", "fr": "COVID-19", "ar": "كوفيد-19"},
+    "description": {
+      "en": "A respiratory infection caused by the SARS-CoV-2 coronavirus. Loss of smell is a typical sign.",
+      "fr": "Infection respiratoire causée par le coronavirus SARS-CoV-2. La perte de l'odorat est un signe typique.",
+      "ar": "عدوى تنفسية يسببها فيروس كورونا SARS-CoV-2. فقدان حاسة الشم علامة مميزة لها."
+    },
+    "symptoms": {"fever": 0.75, "cough": 0.75, "fatigue": 0.8, "loss_of_smell": 0.6, "breathlessness": 0.35, "muscle_pain": 0.5, "headache": 0.5, "sore_throat": 0.45},
+    "precautions": {
+      "en": ["Take a test (rapid antigen or PCR)", "Isolate and wear a mask around others", "Watch your breathing", "Call emergency services if breathing becomes difficult"],
+      "fr": ["Faire un test (antigénique ou PCR)", "S'isoler et porter un masque près des autres", "Surveiller sa respiration", "Appeler les urgences si la respiration devient difficile"],
+      "ar": ["إجراء اختبار (سريع أو PCR)", "العزل وارتداء الكمامة قرب الآخرين", "مراقبة التنفس", "الاتصال بالطوارئ إذا أصبح التنفس صعبًا"]
+    },
+    "specialist": {"en": "General practitioner", "fr": "Médecin généraliste", "ar": "طبيب عام"}
+  },
+  {
+    "id": "pneumonia", "icd10": "J18.9", "urgency": "high",
+    "name": {"en": "Pneumonia", "fr": "Pneumonie", "ar": "الالتهاب الرئوي"},
+    "description": {
+      "en": "An infection that inflames the air sacs of the lungs. It can be serious, especially in children and older adults.",
+      "fr": "Infection qui enflamme les alvéoles des poumons. Elle peut être grave, surtout chez l'enfant et la personne âgée.",
+      "ar": "عدوى تسبب التهاب الحويصلات الهوائية في الرئتين. قد تكون خطيرة خاصة عند الأطفال وكبار السن."
+    },
+    "symptoms": {"high_fever": 0.8, "cough": 0.9, "phlegm": 0.75, "breathlessness": 0.75, "chest_pain": 0.6, "chills": 0.6, "fatigue": 0.7, "fast_heart_rate": 0.4},
+    "precautions": {
+      "en": ["See a doctor quickly: a chest X-ray may be needed", "Antibiotics only on prescription", "Rest and hydration", "Go to the emergency room if breathing is difficult"],
+      "fr": ["Consulter rapidement : une radio du thorax peut être nécessaire", "Antibiotiques uniquement sur ordonnance", "Repos et hydratation", "Aller aux urgences en cas de gêne respiratoire"],
+      "ar": ["استشارة الطبيب بسرعة: قد يلزم تصوير الصدر بالأشعة", "المضادات الحيوية بوصفة طبية فقط", "الراحة وشرب السوائل", "التوجه إلى الطوارئ عند صعوبة التنفس"]
+    },
+    "specialist": {"en": "Pulmonologist", "fr": "Pneumologue", "ar": "طبيب أمراض الرئة"}
+  },
+  {
+    "id": "asthma", "icd10": "J45", "urgency": "medium",
+    "name": {"en": "Asthma", "fr": "Asthme", "ar": "الربو"},
+    "description": {
+      "en": "A chronic disease where the airways narrow and swell. Attacks cause wheezing and shortness of breath.",
+      "fr": "Maladie chronique où les bronches se rétrécissent et s'enflamment. Les crises provoquent sifflements et essoufflement.",
+      "ar": "مرض مزمن تضيق فيه الشعب الهوائية وتلتهب. تسبب النوبات أزيزًا وضيقًا في التنفس."
+    },
+    "symptoms": {"wheezing": 0.85, "breathlessness": 0.9, "cough": 0.7, "chest_pain": 0.4, "fatigue": 0.3},
+    "precautions": {
+      "en": ["Keep the prescribed reliever inhaler with you", "Avoid known triggers (smoke, dust, pollen)", "Follow a written asthma action plan", "Emergency if the inhaler does not help"],
+      "fr": ["Garder sur soi l'inhalateur de secours prescrit", "Éviter les déclencheurs (fumée, poussière, pollen)", "Suivre un plan d'action écrit", "Urgences si l'inhalateur ne soulage pas"],
+      "ar": ["حمل بخاخ الإسعاف الموصوف دائمًا", "تجنب المحفزات (الدخان، الغبار، حبوب اللقاح)", "اتباع خطة علاج مكتوبة", "التوجه إلى الطوارئ إذا لم يُجدِ البخاخ"]
+    },
+    "specialist": {"en": "Pulmonologist", "fr": "Pneumologue", "ar": "طبيب أمراض الرئة"}
+  },
+  {
+    "id": "gastroenteritis", "icd10": "A09", "urgency": "medium",
+    "name": {"en": "Gastroenteritis", "fr": "Gastro-entérite", "ar": "التهاب المعدة والأمعاء"},
+    "description": {
+      "en": "An inflammation of the stomach and intestines, often viral. The main risk is dehydration.",
+      "fr": "Inflammation de l'estomac et de l'intestin, souvent virale. Le principal risque est la déshydratation.",
+      "ar": "التهاب في المعدة والأمعاء، غالبًا فيروسي. الخطر الرئيسي هو الجفاف."
+    },
+    "symptoms": {"diarrhoea": 0.9, "vomiting": 0.7, "nausea": 0.8, "abdominal_pain": 0.75, "mild_fever": 0.4, "dehydration": 0.35, "loss_of_appetite": 0.5},
+    "precautions": {
+      "en": ["Drink oral rehydration solution in small sips", "Eat light meals", "Wash hands carefully", "See a doctor if blood in stool or signs of dehydration"],
+      "fr": ["Boire une solution de réhydratation orale par petites gorgées", "Manger léger", "Se laver soigneusement les mains", "Consulter si sang dans les selles ou signes de déshydratation"],
+      "ar": ["شرب محلول الإماهة الفموي على دفعات صغيرة", "تناول وجبات خفيفة", "غسل اليدين جيدًا", "استشارة الطبيب عند وجود دم في البراز أو علامات جفاف"]
+    },
+    "specialist": {"en": "General practitioner", "fr": "Médecin généraliste", "ar": "طبيب عام"}
+  },
+  {
+    "id": "urinary_tract_infection", "icd10": "N39.0", "urgency": "medium",
+    "name": {"en": "Urinary tract infection", "fr": "Infection urinaire", "ar": "التهاب المسالك البولية"},
+    "description": {
+      "en": "A bacterial infection of the bladder or urinary tract. It is more frequent in women.",
+      "fr": "Infection bactérienne de la vessie ou des voies urinaires. Elle est plus fréquente chez la femme.",
+      "ar": "عدوى بكتيرية في المثانة أو المسالك البولية. وهي أكثر شيوعًا عند النساء."
+    },
+    "symptoms": {"burning_micturition": 0.9, "frequent_urination": 0.85, "foul_smell_of_urine": 0.6, "abdominal_pain": 0.5, "mild_fever": 0.3, "dark_urine": 0.25},
+    "precautions": {
+      "en": ["Drink plenty of water", "See a doctor for a urine test", "Antibiotics only on prescription", "Urgent visit if fever or back pain appear"],
+      "fr": ["Boire beaucoup d'eau", "Consulter pour un examen d'urine (ECBU)", "Antibiotiques uniquement sur ordonnance", "Consulter en urgence si fièvre ou douleur dans le dos"],
+      "ar": ["شرب الكثير من الماء", "استشارة الطبيب لإجراء تحليل البول", "المضادات الحيوية بوصفة طبية فقط", "مراجعة عاجلة عند ظهور حمى أو ألم في الظهر"]
+    },
+    "specialist": {"en": "General practitioner / Urologist", "fr": "Généraliste / Urologue", "ar": "طبيب عام / طبيب المسالك البولية"}
+  },
+  {
+    "id": "migraine", "icd10": "G43", "urgency": "low",
+    "name": {"en": "Migraine", "fr": "Migraine", "ar": "الشقيقة"},
+    "description": {
+      "en": "A neurological condition with recurrent, often one-sided, throbbing headaches. Light and noise make it worse.",
+      "fr": "Affection neurologique avec des maux de tête récurrents, souvent d'un seul côté et pulsatiles. La lumière et le bruit l'aggravent.",
+      "ar": "اضطراب عصبي يتميز بنوبات صداع نابض متكررة، غالبًا في جهة واحدة. يزداد مع الضوء والضجيج."
+    },
+    "symptoms": {"headache": 0.95, "nausea": 0.6, "light_sensitivity": 0.7, "vomiting": 0.3, "dizziness": 0.3, "blurred_vision": 0.25},
+    "precautions": {
+      "en": ["Rest in a dark, quiet room", "Keep a headache diary to find triggers", "Regular sleep and meals", "Emergency if sudden, violent headache"],
+      "fr": ["Se reposer dans une pièce sombre et calme", "Tenir un carnet pour repérer les déclencheurs", "Sommeil et repas réguliers", "Urgences si mal de tête brutal et violent"],
+      "ar": ["الراحة في غرفة مظلمة وهادئة", "تدوين النوبات لمعرفة المحفزات", "انتظام النوم والوجبات", "الطوارئ عند صداع مفاجئ وعنيف"]
+    },
+    "specialist": {"en": "Neurologist", "fr": "Neurologue", "ar": "طبيب أعصاب"}
+  },
+  {
+    "id": "hypertension", "icd10": "I10", "urgency": "medium",
+    "name": {"en": "High blood pressure", "fr": "Hypertension artérielle", "ar": "ارتفاع ضغط الدم"},
+    "description": {
+      "en": "Blood pressure that stays too high. It is often silent but increases the risk of stroke and heart disease.",
+      "fr": "Pression artérielle trop élevée de façon durable. Souvent silencieuse, elle augmente le risque d'AVC et de maladie cardiaque.",
+      "ar": "ضغط دم مرتفع بشكل مستمر. غالبًا ما يكون صامتًا لكنه يزيد خطر السكتة الدماغية وأمراض القلب."
+    },
+    "symptoms": {"headache": 0.6, "dizziness": 0.55, "blurred_vision": 0.35, "chest_pain": 0.2, "fatigue": 0.35, "fast_heart_rate": 0.3},
+    "precautions": {
+      "en": ["Measure your blood pressure regularly", "Reduce salt and stay active", "Take treatment as prescribed", "Emergency if chest pain or weakness on one side"],
+      "fr": ["Mesurer régulièrement sa tension", "Réduire le sel et bouger", "Prendre le traitement comme prescrit", "Urgences si douleur thoracique ou faiblesse d'un côté du corps"],
+      "ar": ["قياس ضغط الدم بانتظام", "التقليل من الملح وممارسة النشاط البدني", "أخذ العلاج كما وُصف", "الطوارئ عند ألم في الصدر أو ضعف في جهة من الجسم"]
+    },
+    "specialist": {"en": "Cardiologist", "fr": "Cardiologue", "ar": "طبيب قلب"}
+  },
+  {
+    "id": "diabetes_type2", "icd10": "E11", "urgency": "medium",
+    "name": {"en": "Type 2 diabetes", "fr": "Diabète de type 2", "ar": "السكري من النوع الثاني"},
+    "description": {
+      "en": "A chronic disease where blood sugar is too high because the body uses insulin poorly.",
+      "fr": "Maladie chronique où le sucre dans le sang est trop élevé car le corps utilise mal l'insuline.",
+      "ar": "مرض مزمن يرتفع فيه سكر الدم لأن الجسم لا يستخدم الأنسولين بشكل جيد."
+    },
+    "symptoms": {"excessive_thirst": 0.8, "frequent_urination": 0.8, "excessive_hunger": 0.5, "fatigue": 0.6, "weight_loss": 0.4, "blurred_vision": 0.35},
+    "precautions": {
+      "en": ["Get a blood sugar test (fasting glucose or HbA1c)", "Balanced diet and physical activity", "Regular follow-up with a doctor", "Check your feet and eyes every year"],
+      "fr": ["Faire une glycémie à jeun ou une HbA1c", "Alimentation équilibrée et activité physique", "Suivi régulier chez le médecin", "Contrôler les pieds et les yeux chaque année"],
+      "ar": ["إجراء تحليل السكر (صائم أو HbA1c)", "نظام غذائي متوازن ونشاط بدني", "متابعة منتظمة مع الطبيب", "فحص القدمين والعينين سنويًا"]
+    },
+    "specialist": {"en": "Endocrinologist", "fr": "Endocrinologue", "ar": "طبيب الغدد الصماء"}
+  },
+  {
+    "id": "allergic_rhinitis", "icd10": "J30.4", "urgency": "low",
+    "name": {"en": "Allergic rhinitis", "fr": "Rhinite allergique", "ar": "التهاب الأنف التحسسي"},
+    "description": {
+      "en": "An allergic reaction of the nose to pollen, dust or animal hair. There is no fever.",
+      "fr": "Réaction allergique du nez au pollen, à la poussière ou aux poils d'animaux. Il n'y a pas de fièvre.",
+      "ar": "رد فعل تحسسي في الأنف تجاه حبوب اللقاح أو الغبار أو شعر الحيوانات. لا تصاحبه حمى."
+    },
+    "symptoms": {"sneezing": 0.9, "runny_nose": 0.85, "itching": 0.6, "watering_eyes": 0.7, "congestion": 0.7},
+    "precautions": {
+      "en": ["Avoid the allergen when possible", "Air the house and wash bedding", "Ask a pharmacist about antihistamines", "See an allergist if it comes back often"],
+      "fr": ["Éviter l'allergène si possible", "Aérer et laver la literie", "Demander conseil au pharmacien sur les antihistaminiques", "Voir un allergologue si cela revient souvent"],
+      "ar": ["تجنب مسبب الحساسية قدر الإمكان", "تهوية المنزل وغسل أغطية السرير", "استشارة الصيدلي حول مضادات الهيستامين", "مراجعة طبيب الحساسية إذا تكرر الأمر"]
+    },
+    "specialist": {"en": "Allergist", "fr": "Allergologue", "ar": "طبيب الحساسية"}
+  },
+  {
+    "id": "malaria", "icd10": "B54", "urgency": "high",
+    "name": {"en": "Malaria", "fr": "Paludisme", "ar": "الملاريا"},
+    "description": {
+      "en": "A parasitic disease transmitted by mosquito bites in tropical areas. Fever comes in waves with chills and sweats.",
+      "fr": "Maladie parasitaire transmise par les piqûres de moustiques en zone tropicale. La fièvre arrive par accès avec frissons et sueurs.",
+      "ar": "مرض طفيلي ينتقل عبر لدغات البعوض في المناطق الاستوائية. تأتي الحمى على شكل نوبات مع قشعريرة وتعرق."
+    },
+    "symptoms": {"high_fever": 0.9, "chills": 0.85, "sweating": 0.75, "headache": 0.7, "nausea": 0.45, "vomiting": 0.35, "muscle_pain": 0.5, "fatigue": 0.6},
+    "precautions": {
+      "en": ["Any fever after a stay in a malaria area needs an urgent test", "Use mosquito nets and repellent", "Never self-medicate", "Take preventive treatment before travel if advised"],
+      "fr": ["Toute fièvre après un séjour en zone d'endémie impose un test en urgence", "Utiliser moustiquaires et répulsifs", "Ne jamais s'automédiquer", "Prendre un traitement préventif avant un voyage si conseillé"],
+      "ar": ["أي حمى بعد الإقامة في منطقة موبوءة تستوجب فحصًا عاجلًا", "استعمال الناموسيات وطارد البعوض", "عدم تناول الأدوية دون استشارة", "أخذ العلاج الوقائي قبل السفر إذا نُصح به"]
+    },
+    "specialist": {"en": "Infectious disease specialist", "fr": "Infectiologue", "ar": "طبيب الأمراض المعدية"}
+  },
+  {
+    "id": "typhoid", "icd10": "A01.0", "urgency": "high",
+    "name": {"en": "Typhoid fever", "fr": "Fièvre typhoïde", "ar": "حمى التيفوئيد"},
+    "description": {
+      "en": "A bacterial infection spread by contaminated food or water. Fever rises progressively over several days.",
+      "fr": "Infection bactérienne transmise par l'eau ou les aliments contaminés. La fièvre monte progressivement sur plusieurs jours.",
+      "ar": "عدوى بكتيرية تنتقل عبر الماء أو الطعام الملوث. ترتفع الحمى تدريجيًا على مدى عدة أيام."
+    },
+    "symptoms": {"high_fever": 0.9, "abdominal_pain": 0.7, "headache": 0.7, "fatigue": 0.8, "constipation": 0.45, "diarrhoea": 0.35, "loss_of_appetite": 0.6, "nausea": 0.3},
+    "precautions": {
+      "en": ["See a doctor for blood tests", "Drink safe (boiled or bottled) water", "Wash hands and food carefully", "Vaccination for travellers to risk areas"],
+      "fr": ["Consulter pour des analyses de sang", "Boire de l'eau sûre (bouillie ou en bouteille)", "Bien laver les mains et les aliments", "Vaccination pour les voyageurs en zone à risque"],
+      "ar": ["استشارة الطبيب لإجراء تحاليل الدم", "شرب ماء آمن (مغلي أو معبأ)", "غسل اليدين والطعام جيدًا", "التطعيم للمسافرين إلى المناطق الموبوءة"]
+    },
+    "specialist": {"en": "Infectious disease specialist", "fr": "Infectiologue", "ar": "طبيب الأمراض المعدية"}
+  },
+  {
+    "id": "dengue", "icd10": "A90", "urgency": "high",
+    "name": {"en": "Dengue", "fr": "Dengue", "ar": "حمى الضنك"},
+    "description": {
+      "en": "A viral infection transmitted by Aedes mosquitoes. It causes high fever and strong joint and eye pain.",
+      "fr": "Infection virale transmise par les moustiques Aedes. Elle donne une forte fièvre et de fortes douleurs articulaires et oculaires.",
+      "ar": "عدوى فيروسية ينقلها بعوض الزاعجة. تسبب حمى شديدة وآلامًا قوية في المفاصل وخلف العينين."
+    },
+    "symptoms": {"high_fever": 0.9, "joint_pain": 0.8, "pain_behind_eyes": 0.65, "muscle_pain": 0.7, "headache": 0.75, "skin_rash": 0.5, "nausea": 0.4, "fatigue": 0.5},
+    "precautions": {
+      "en": ["See a doctor for a blood test", "Avoid aspirin and ibuprofen (bleeding risk)", "Drink a lot of fluids", "Emergency if bleeding or severe abdominal pain"],
+      "fr": ["Consulter pour une prise de sang", "Éviter l'aspirine et l'ibuprofène (risque de saignement)", "Boire abondamment", "Urgences en cas de saignement ou de forte douleur abdominale"],
+      "ar": ["استشارة الطبيب لإجراء تحليل دم", "تجنب الأسبرين والإيبوبروفين (خطر النزيف)", "شرب الكثير من السوائل", "الطوارئ عند حدوث نزيف أو ألم شديد في البطن"]
+    },
+    "specialist": {"en": "Infectious disease specialist", "fr": "Infectiologue", "ar": "طبيب الأمراض المعدية"}
+  },
+  {
+    "id": "iron_deficiency_anemia", "icd10": "D50", "urgency": "low",
+    "name": {"en": "Iron-deficiency anemia", "fr": "Anémie ferriprive", "ar": "فقر الدم بسبب نقص الحديد"},
+    "description": {
+      "en": "A lack of red blood cells caused by low iron. It makes people tired, pale and short of breath on effort.",
+      "fr": "Manque de globules rouges dû à un déficit en fer. Il rend fatigué, pâle et essoufflé à l'effort.",
+      "ar": "نقص في كريات الدم الحمراء بسبب قلة الحديد. يسبب التعب والشحوب وضيق التنفس عند المجهود."
+    },
+    "symptoms": {"fatigue": 0.9, "pale_skin": 0.75, "dizziness": 0.55, "breathlessness": 0.45, "fast_heart_rate": 0.45, "headache": 0.3},
+    "precautions": {
+      "en": ["Get a blood count (CBC) and ferritin test", "Eat iron-rich foods (lentils, meat, spinach)", "Iron supplements only on medical advice", "Look for the cause with your doctor"],
+      "fr": ["Faire une NFS et un dosage de la ferritine", "Manger des aliments riches en fer (lentilles, viande, épinards)", "Fer en complément uniquement sur avis médical", "Chercher la cause avec son médecin"],
+      "ar": ["إجراء تعداد الدم الكامل وتحليل الفيريتين", "تناول أطعمة غنية بالحديد (العدس، اللحم، السبانخ)", "مكملات الحديد فقط بعد استشارة الطبيب", "البحث عن السبب مع الطبيب"]
+    },
+    "specialist": {"en": "General practitioner / Hematologist", "fr": "Généraliste / Hématologue", "ar": "طبيب عام / طبيب أمراض الدم"}
+  },
+  {
+    "id": "hepatitis_a", "icd10": "B15", "urgency": "medium",
+    "name": {"en": "Hepatitis A", "fr": "Hépatite A", "ar": "التهاب الكبد أ"},
+    "description": {
+      "en": "A viral liver infection spread through contaminated food or water. It can cause jaundice (yellow skin).",
+      "fr": "Infection virale du foie transmise par l'eau ou les aliments contaminés. Elle peut donner une jaunisse (peau jaune).",
+      "ar": "عدوى فيروسية في الكبد تنتقل عبر الماء أو الطعام الملوث. قد تسبب اليرقان (اصفرار الجلد)."
+    },
+    "symptoms": {"yellowish_skin": 0.75, "dark_urine": 0.7, "fatigue": 0.85, "nausea": 0.6, "abdominal_pain": 0.55, "loss_of_appetite": 0.7, "mild_fever": 0.45},
+    "precautions": {
+      "en": ["See a doctor for liver blood tests", "Avoid alcohol and unnecessary medicines", "Strict hand hygiene", "Vaccination protects close contacts"],
+      "fr": ["Consulter pour un bilan hépatique", "Éviter l'alcool et les médicaments inutiles", "Hygiène stricte des mains", "La vaccination protège l'entourage"],
+      "ar": ["استشارة الطبيب لإجراء تحاليل وظائف الكبد", "تجنب الكحول والأدوية غير الضرورية", "نظافة صارمة لليدين", "التطعيم يحمي المخالطين"]
+    },
+    "specialist": {"en": "Gastroenterologist / Hepatologist", "fr": "Gastro-entérologue / Hépatologue", "ar": "طبيب الجهاز الهضمي والكبد"}
+  },
+  {
+    "id": "atopic_dermatitis", "icd10": "L20", "urgency": "low",
+    "name": {"en": "Eczema (atopic dermatitis)", "fr": "Eczéma (dermatite atopique)", "ar": "الإكزيما (التهاب الجلد التأتبي)"},
+    "description": {
+      "en": "A chronic inflammation of the skin with dry, itchy patches. It is not contagious.",
+      "fr": "Inflammation chronique de la peau avec des plaques sèches qui démangent. Elle n'est pas contagieuse.",
+      "ar": "التهاب مزمن في الجلد يظهر على شكل بقع جافة مع حكة. وهو غير معدٍ."
+    },
+    "symptoms": {"itching": 0.95, "dry_skin": 0.85, "skin_rash": 0.8},
+    "precautions": {
+      "en": ["Moisturise the skin every day", "Use mild soap and lukewarm water", "Avoid scratching and irritating fabrics", "See a dermatologist if it spreads or gets infected"],
+      "fr": ["Hydrater la peau tous les jours (émollient)", "Utiliser un savon doux et de l'eau tiède", "Éviter de se gratter et les tissus irritants", "Voir un dermatologue si cela s'étend ou s'infecte"],
+      "ar": ["ترطيب الجلد يوميًا", "استعمال صابون لطيف وماء فاتر", "تجنب الحك والأقمشة المهيجة", "مراجعة طبيب الجلد إذا انتشر أو التهب"]
+    },
+    "specialist": {"en": "Dermatologist", "fr": "Dermatologue", "ar": "طبيب الأمراض الجلدية"}
+  }
+]

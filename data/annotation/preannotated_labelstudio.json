@@ -1,0 +1,1696 @@
+[
+ {
+  "data": {
+   "id": 1,
+   "text": "Patient de 45 ans, fièvre élevée et toux depuis trois jours, suspicion de pneumonie.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 19,
+       "end": 32,
+       "text": "fièvre élevée",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 36,
+       "end": 40,
+       "text": "toux",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 74,
+       "end": 83,
+       "text": "pneumonie",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 2,
+   "text": "La patiente se plaint de brûlures en urinant ; on prescrit de l'amoxicilline après ECBU.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 25,
+       "end": 44,
+       "text": "brûlures en urinant",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 64,
+       "end": 76,
+       "text": "amoxicilline",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 3,
+   "text": "Diabète de type 2 connu, traité par metformine, soif excessive ces derniers jours.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 17,
+       "text": "Diabète de type 2",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 36,
+       "end": 46,
+       "text": "metformine",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 48,
+       "end": 62,
+       "text": "soif excessive",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 4,
+   "text": "Crise d'asthme avec sifflement respiratoire, soulagée par le salbutamol.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 8,
+       "end": 14,
+       "text": "asthme",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 20,
+       "end": 43,
+       "text": "sifflement respiratoire",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 61,
+       "end": 71,
+       "text": "salbutamol",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 5,
+   "text": "Enfant avec diarrhée et vomissements, risque de déshydratation, SRO conseillé.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 12,
+       "end": 20,
+       "text": "diarrhée",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 24,
+       "end": 36,
+       "text": "vomissements",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 48,
+       "end": 62,
+       "text": "déshydratation",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 64,
+       "end": 67,
+       "text": "SRO",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 6,
+   "text": "Maux de tête pulsatiles et nausées, tableau compatible avec une migraine.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 12,
+       "text": "Maux de tête",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 27,
+       "end": 34,
+       "text": "nausées",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 64,
+       "end": 72,
+       "text": "migraine",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 7,
+   "text": "Grippe probable : frissons, douleurs musculaires et fatigue ; paracétamol si besoin.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 6,
+       "text": "Grippe",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 18,
+       "end": 26,
+       "text": "frissons",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 28,
+       "end": 48,
+       "text": "douleurs musculaires",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 52,
+       "end": 59,
+       "text": "fatigue",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 62,
+       "end": 73,
+       "text": "paracétamol",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 8,
+   "text": "Hypertension artérielle mal contrôlée, vertiges et vision floue.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 23,
+       "text": "Hypertension artérielle",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 39,
+       "end": 47,
+       "text": "vertiges",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 51,
+       "end": 63,
+       "text": "vision floue",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 9,
+   "text": "Peau jaune et urines foncées après un voyage, on recherche une hépatite A.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 10,
+       "text": "Peau jaune",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 14,
+       "end": 28,
+       "text": "urines foncées",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 63,
+       "end": 73,
+       "text": "hépatite A",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 10,
+   "text": "Démangeaisons et peau sèche aux plis des coudes, eczéma probable.",
+   "lang": "fr"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 13,
+       "text": "Démangeaisons",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 17,
+       "end": 27,
+       "text": "peau sèche",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 49,
+       "end": 55,
+       "text": "eczéma",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 11,
+   "text": "Fever, chills and sweating after a trip to Africa; malaria must be ruled out.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 5,
+       "text": "Fever",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 7,
+       "end": 13,
+       "text": "chills",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 18,
+       "end": 26,
+       "text": "sweating",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 51,
+       "end": 58,
+       "text": "malaria",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 12,
+   "text": "The patient reports sneezing and watery eyes every spring, consistent with allergic rhinitis.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 20,
+       "end": 28,
+       "text": "sneezing",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 33,
+       "end": 44,
+       "text": "watery eyes",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 75,
+       "end": 92,
+       "text": "allergic rhinitis",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 13,
+   "text": "Persistent fatigue and pale skin; blood test shows iron-deficiency anemia.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 11,
+       "end": 18,
+       "text": "fatigue",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 23,
+       "end": 32,
+       "text": "pale skin",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 51,
+       "end": 73,
+       "text": "iron-deficiency anemia",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 14,
+   "text": "Loss of smell and cough for two days, COVID-19 test requested.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 13,
+       "text": "Loss of smell",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 18,
+       "end": 23,
+       "text": "cough",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 38,
+       "end": 46,
+       "text": "COVID-19",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 15,
+   "text": "High fever with joint pain and skin rash, dengue suspected; avoid ibuprofen.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 10,
+       "text": "High fever",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 16,
+       "end": 26,
+       "text": "joint pain",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 31,
+       "end": 40,
+       "text": "skin rash",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 42,
+       "end": 48,
+       "text": "dengue",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 66,
+       "end": 75,
+       "text": "ibuprofen",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 16,
+   "text": "Burning urination and frequent urination, urinary tract infection treated with antibiotics.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 17,
+       "text": "Burning urination",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 22,
+       "end": 40,
+       "text": "frequent urination",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 42,
+       "end": 65,
+       "text": "urinary tract infection",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 79,
+       "end": 90,
+       "text": "antibiotics",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 17,
+   "text": "Shortness of breath and wheezing at night, asthma controlled with salbutamol.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 19,
+       "text": "Shortness of breath",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 24,
+       "end": 32,
+       "text": "wheezing",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 43,
+       "end": 49,
+       "text": "asthma",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 66,
+       "end": 76,
+       "text": "salbutamol",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 18,
+   "text": "Headache and dizziness, blood pressure 165/100, hypertension confirmed.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 8,
+       "text": "Headache",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 13,
+       "end": 22,
+       "text": "dizziness",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 48,
+       "end": 60,
+       "text": "hypertension",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 19,
+   "text": "Abdominal pain and high fever for a week, typhoid fever is possible.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 14,
+       "text": "Abdominal pain",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 19,
+       "end": 29,
+       "text": "high fever",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 42,
+       "end": 55,
+       "text": "typhoid fever",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 20,
+   "text": "Type 2 diabetes managed with metformin and insulin.",
+   "lang": "en"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 15,
+       "text": "Type 2 diabetes",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 29,
+       "end": 38,
+       "text": "metformin",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 43,
+       "end": 50,
+       "text": "insulin",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 21,
+   "text": "مريض يعاني من حمى شديدة وسعال منذ ثلاثة أيام مع اشتباه في الالتهاب الرئوي.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 14,
+       "end": 23,
+       "text": "حمى شديدة",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 25,
+       "end": 29,
+       "text": "سعال",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 58,
+       "end": 73,
+       "text": "الالتهاب الرئوي",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 22,
+   "text": "تشكو المريضة من حرقة عند التبول وتم وصف أموكسيسيلين.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 16,
+       "end": 31,
+       "text": "حرقة عند التبول",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 40,
+       "end": 51,
+       "text": "أموكسيسيلين",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 23,
+   "text": "صداع وغثيان وحساسية للضوء، الأعراض متوافقة مع الشقيقة.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 4,
+       "text": "صداع",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 6,
+       "end": 11,
+       "text": "غثيان",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 13,
+       "end": 25,
+       "text": "حساسية للضوء",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 46,
+       "end": 53,
+       "text": "الشقيقة",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 24,
+   "text": "طفل يعاني من إسهال وتقيؤ مع خطر الجفاف.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 13,
+       "end": 18,
+       "text": "إسهال",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 20,
+       "end": 24,
+       "text": "تقيؤ",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 25,
+   "text": "مريض السكري من النوع الثاني يتناول ميتفورمين ويشكو من عطش شديد.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 5,
+       "end": 27,
+       "text": "السكري من النوع الثاني",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 35,
+       "end": 44,
+       "text": "ميتفورمين",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 54,
+       "end": 62,
+       "text": "عطش شديد",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 26,
+   "text": "نوبة ربو مع ضيق التنفس تحسنت بعد سالبوتامول.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 12,
+       "end": 22,
+       "text": "ضيق التنفس",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 33,
+       "end": 43,
+       "text": "سالبوتامول",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 27,
+   "text": "حمى وقشعريرة وتعرق بعد السفر، يجب استبعاد الملاريا.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 3,
+       "text": "حمى",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 5,
+       "end": 12,
+       "text": "قشعريرة",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 14,
+       "end": 18,
+       "text": "تعرق",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 42,
+       "end": 50,
+       "text": "الملاريا",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 28,
+   "text": "اصفرار الجلد وبول داكن، يشتبه في التهاب الكبد أ.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 12,
+       "text": "اصفرار الجلد",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 14,
+       "end": 22,
+       "text": "بول داكن",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 33,
+       "end": 47,
+       "text": "التهاب الكبد أ",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 29,
+   "text": "تعب وشحوب البشرة بسبب فقر الدم، ينصح بالحديد بعد استشارة الطبيب.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 3,
+       "text": "تعب",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 5,
+       "end": 16,
+       "text": "شحوب البشرة",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 22,
+       "end": 30,
+       "text": "فقر الدم",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 38,
+       "end": 44,
+       "text": "الحديد",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": 30,
+   "text": "صداع ودوخة مع ارتفاع ضغط الدم، يتناول المريض الأسبرين بدون وصفة.",
+   "lang": "ar"
+  },
+  "predictions": [
+   {
+    "model_version": "lexicon-v1",
+    "result": [
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 0,
+       "end": 4,
+       "text": "صداع",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 6,
+       "end": 10,
+       "text": "دوخة",
+       "labels": [
+        "SYMPTOM"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 14,
+       "end": 29,
+       "text": "ارتفاع ضغط الدم",
+       "labels": [
+        "DISEASE"
+       ]
+      }
+     },
+     {
+      "from_name": "label",
+      "to_name": "text",
+      "type": "labels",
+      "value": {
+       "start": 45,
+       "end": 53,
+       "text": "الأسبرين",
+       "labels": [
+        "DRUG"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

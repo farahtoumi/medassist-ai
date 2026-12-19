@@ -1,0 +1,38 @@
+[
+  {
+    "id": "when_to_call_emergency",
+    "title": {"en": "When to call emergency services", "fr": "Quand appeler les urgences", "ar": "متى يجب الاتصال بالطوارئ"},
+    "text": {
+      "en": "Call emergency services immediately in case of chest pain lasting more than a few minutes, difficulty breathing, sudden weakness or numbness on one side of the body, difficulty speaking, loss of consciousness, a seizure, heavy bleeding, or a high fever with a stiff neck. In Tunisia the medical emergency number (SAMU) is 190; in Europe 112 works everywhere. Do not drive yourself to the hospital if you feel unwell.",
+      "fr": "Appelez immédiatement les urgences en cas de douleur thoracique qui dure plus de quelques minutes, de difficulté à respirer, de faiblesse ou d'engourdissement brutal d'un côté du corps, de difficulté à parler, de perte de connaissance, de convulsions, de saignement abondant ou de forte fièvre avec raideur de la nuque. En Tunisie, le numéro du SAMU est le 190 ; en Europe, le 112 fonctionne partout. Ne conduisez pas vous-même jusqu'à l'hôpital si vous vous sentez mal.",
+      "ar": "اتصل بالطوارئ فورًا في حالة ألم في الصدر يدوم أكثر من بضع دقائق، أو صعوبة في التنفس، أو ضعف أو خدر مفاجئ في جهة من الجسم، أو صعوبة في الكلام، أو فقدان الوعي، أو تشنجات، أو نزيف حاد، أو حمى شديدة مع تيبس الرقبة. في تونس رقم الإسعاف الطبي (SAMU) هو 190، وفي أوروبا يعمل الرقم 112 في كل مكان. لا تقد السيارة بنفسك إلى المستشفى إذا كنت تشعر بتوعك."
+    }
+  },
+  {
+    "id": "fever",
+    "title": {"en": "Managing a fever", "fr": "Gérer une fièvre", "ar": "التعامل مع الحمى"},
+    "text": {
+      "en": "Fever is a body temperature of 38 °C or more. It is a defence reaction against infection. Rest, drink regularly and wear light clothes. Paracetamol can relieve discomfort; always follow the dose on the leaflet and never combine several products containing paracetamol. See a doctor if fever lasts more than 3 days, is above 39.5 °C, or comes with a rash, stiff neck, difficulty breathing or confusion. Infants under 3 months with fever must always be seen by a doctor.",
+      "fr": "On parle de fièvre à partir de 38 °C. C'est une réaction de défense contre une infection. Reposez-vous, buvez régulièrement et portez des vêtements légers. Le paracétamol peut soulager l'inconfort ; respectez toujours la dose de la notice et ne cumulez jamais plusieurs produits qui en contiennent. Consultez si la fièvre dure plus de 3 jours, dépasse 39,5 °C ou s'accompagne d'éruption, de raideur de la nuque, de gêne respiratoire ou de confusion. Un nourrisson de moins de 3 mois qui a de la fièvre doit toujours être vu par un médecin.",
+      "ar": "تُعتبر الحمى ابتداءً من 38 درجة مئوية. وهي رد فعل دفاعي ضد العدوى. استرح واشرب بانتظام وارتدِ ملابس خفيفة. يمكن للباراسيتامول تخفيف الانزعاج؛ احترم دائمًا الجرعة المذكورة في النشرة ولا تجمع بين عدة أدوية تحتوي عليه. راجع الطبيب إذا استمرت الحمى أكثر من 3 أيام أو تجاوزت 39.5 درجة أو صاحبها طفح جلدي أو تيبس الرقبة أو صعوبة التنفس أو ارتباك. الرضيع دون 3 أشهر المصاب بالحمى يجب أن يفحصه الطبيب دائمًا."
+    }
+  },
+  {
+    "id": "dehydration",
+    "title": {"en": "Dehydration and oral rehydration", "fr": "Déshydratation et réhydratation orale", "ar": "الجفاف والإماهة الفموية"},
+    "text": {
+      "en": "Dehydration happens when the body loses more water than it takes in, for example with diarrhoea, vomiting or fever. Signs include thirst, dry mouth, dark urine, little urine, dizziness and fatigue. Oral rehydration solution (ORS), recommended by the WHO, replaces water and salts better than plain water; drink it in small, frequent sips. Children, elderly people and pregnant women are more at risk. Seek urgent care if the person is drowsy, does not urinate for many hours or cannot keep fluids down.",
+      "fr": "La déshydratation survient quand le corps perd plus d'eau qu'il n'en reçoit, par exemple avec une diarrhée, des vomissements ou de la fièvre. Les signes sont la soif, la bouche sèche, des urines foncées et rares, des vertiges et de la fatigue. Le soluté de réhydratation orale (SRO), recommandé par l'OMS, remplace l'eau et les sels mieux que l'eau seule ; il se boit par petites gorgées fréquentes. Les enfants, les personnes âgées et les femmes enceintes sont plus à risque. Consultez en urgence si la personne est somnolente, n'urine plus depuis plusieurs heures ou ne garde pas les liquides.",
+      "ar": "يحدث الجفاف عندما يفقد الجسم ماءً أكثر مما يتلقاه، مثلًا عند الإسهال أو التقيؤ أو الحمى. من علاماته العطش وجفاف الفم وقلة البول ولونه الداكن والدوخة والتعب. محلول الإماهة الفموي الذي توصي به منظمة الصحة العالمية يعوض الماء والأملاح أفضل من الماء وحده، ويُشرب على دفعات صغيرة ومتكررة. الأطفال وكبار السن والحوامل أكثر عرضة للخطر. اطلب الرعاية العاجلة إذا كان الشخص نعسانًا أو لم يتبول منذ ساعات طويلة أو لا يحتفظ بالسوائل."
+    }
+  },
+  {
+    "id": "antibiotics",
+    "title": {"en": "Using antibiotics correctly", "fr": "Bien utiliser les antibiotiques", "ar": "الاستعمال الصحيح للمضادات الحيوية"},
+    "text": {
+      "en": "Antibiotics only work against bacteria. They are useless against viruses such as colds, flu or COVID-19. Take them only when prescribed by a doctor, at the prescribed dose and for the full duration, even if you feel better. Never share or reuse leftover antibiotics. Misuse makes bacteria resistant, which the WHO considers one of the biggest threats to global health.",
+      "fr": "Les antibiotiques n'agissent que contre les bactéries. Ils sont inutiles contre les virus comme le rhume, la grippe ou la COVID-19. Prenez-les uniquement sur prescription médicale, à la dose prescrite et pendant toute la durée indiquée, même si vous allez mieux. Ne partagez jamais et ne réutilisez pas un reste d'antibiotiques. Le mauvais usage rend les bactéries résistantes, ce que l'OMS considère comme l'une des plus grandes menaces pour la santé mondiale.",
+      "ar": "تعمل المضادات الحيوية ضد البكتيريا فقط، ولا فائدة منها ضد الفيروسات مثل نزلة البرد أو الإنفلونزا أو كوفيد-19. لا تتناولها إلا بوصفة طبية، وبالجرعة الموصوفة وطوال المدة المحددة حتى لو شعرت بتحسن. لا تشارك المضادات الحيوية مع غيرك ولا تستعمل ما تبقى منها. سوء الاستعمال يجعل البكتيريا مقاومة، وهو ما تعتبره منظمة الصحة العالمية من أكبر التهديدات للصحة العالمية."
+    }
+  }
+]

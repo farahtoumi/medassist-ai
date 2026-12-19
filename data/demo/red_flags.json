@@ -1,0 +1,126 @@
+{
+  "symptom_rules": [
+    {
+      "all": [
+        "chest_pain",
+        "breathlessness"
+      ],
+      "message": {
+        "en": "Chest pain with shortness of breath can be a heart or lung emergency. Call emergency services now.",
+        "fr": "Une douleur thoracique avec essoufflement peut être une urgence cardiaque ou pulmonaire. Appelez les urgences maintenant.",
+        "ar": "ألم الصدر مع ضيق التنفس قد يكون حالة طارئة في القلب أو الرئتين. اتصل بالطوارئ الآن."
+      }
+    },
+    {
+      "all": [
+        "stiff_neck"
+      ],
+      "any": [
+        "fever",
+        "high_fever"
+      ],
+      "message": {
+        "en": "Fever with a stiff neck can be a sign of meningitis. Go to the emergency room immediately.",
+        "fr": "Fièvre et raideur de la nuque peuvent signaler une méningite. Allez aux urgences immédiatement.",
+        "ar": "الحمى مع تيبس الرقبة قد تكون علامة على التهاب السحايا. توجه إلى الطوارئ فورًا."
+      }
+    },
+    {
+      "all": [
+        "confusion"
+      ],
+      "message": {
+        "en": "Sudden confusion needs urgent medical evaluation.",
+        "fr": "Une confusion soudaine nécessite une évaluation médicale urgente.",
+        "ar": "الارتباك المفاجئ يستدعي تقييمًا طبيًا عاجلًا."
+      }
+    },
+    {
+      "all": [
+        "dehydration",
+        "vomiting"
+      ],
+      "message": {
+        "en": "Vomiting with dehydration: if you cannot keep fluids down, see a doctor today.",
+        "fr": "Vomissements avec déshydratation : si vous ne gardez pas les liquides, consultez aujourd'hui.",
+        "ar": "تقيؤ مع جفاف: إذا لم تستطع الاحتفاظ بالسوائل، راجع الطبيب اليوم."
+      }
+    },
+    {
+      "any": [
+        "weakness_of_one_body_side",
+        "slurred_speech"
+      ],
+      "message": {
+        "en": "Weakness on one side of the body or slurred speech can be a stroke. Call emergency services immediately and note the time symptoms started.",
+        "fr": "Une faiblesse d'un côté du corps ou une difficulté à parler peut signaler un AVC. Appelez immédiatement les urgences et notez l'heure de début.",
+        "ar": "ضعف في جهة واحدة من الجسم أو صعوبة في الكلام قد يدل على سكتة دماغية. اتصل بالطوارئ فورًا وسجل وقت بداية الأعراض."
+      }
+    },
+    {
+      "any": [
+        "coma",
+        "altered_sensorium"
+      ],
+      "message": {
+        "en": "Loss or alteration of consciousness is an emergency. Call emergency services now.",
+        "fr": "Une perte ou une altération de la conscience est une urgence. Appelez les urgences maintenant.",
+        "ar": "فقدان الوعي أو اضطرابه حالة طارئة. اتصل بالطوارئ الآن."
+      }
+    },
+    {
+      "any": [
+        "stomach_bleeding",
+        "bloody_stool",
+        "blood_in_sputum"
+      ],
+      "message": {
+        "en": "Bleeding (in stool, vomit or sputum) needs urgent medical evaluation.",
+        "fr": "Un saignement (selles, vomissements ou crachats) nécessite une évaluation médicale urgente.",
+        "ar": "النزيف (في البراز أو القيء أو البلغم) يستدعي تقييمًا طبيًا عاجلًا."
+      }
+    }
+  ],
+  "text_keywords": {
+    "en": [
+      "chest pain",
+      "can't breathe",
+      "cannot breathe",
+      "unconscious",
+      "seizure",
+      "stroke",
+      "suicide",
+      "kill myself",
+      "heavy bleeding",
+      "overdose"
+    ],
+    "fr": [
+      "douleur thoracique",
+      "douleur dans la poitrine",
+      "je n'arrive pas à respirer",
+      "inconscient",
+      "convulsion",
+      "avc",
+      "suicide",
+      "me tuer",
+      "saignement abondant",
+      "overdose",
+      "surdosage"
+    ],
+    "ar": [
+      "ألم في الصدر",
+      "لا أستطيع التنفس",
+      "فاقد الوعي",
+      "تشنج",
+      "سكتة دماغية",
+      "انتحار",
+      "نزيف حاد",
+      "جرعة زائدة"
+    ]
+  },
+  "emergency_message": {
+    "en": "⚠️ What you describe may be an emergency. Call your local emergency number now (e.g. 112, 911, 190 in Tunisia, 15 in France). If you are thinking of harming yourself, please contact a crisis line or someone you trust right now.",
+    "fr": "⚠️ Ce que vous décrivez peut être une urgence. Appelez maintenant le numéro d'urgence local (par ex. 190 en Tunisie, 15 ou 112 en France). Si vous pensez à vous faire du mal, contactez tout de suite une ligne d'écoute ou une personne de confiance.",
+    "ar": "⚠️ ما تصفه قد يكون حالة طارئة. اتصل الآن برقم الطوارئ المحلي (مثلًا 190 في تونس، 112). إذا كانت لديك أفكار لإيذاء نفسك، تواصل فورًا مع خط مساعدة أو شخص تثق به."
+  }
+}

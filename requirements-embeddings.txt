@@ -1,0 +1,6 @@
+# Optionnel mais recommandé : embeddings multilingues (recherche inter-langues FR/EN/AR).
+# Installe PyTorch (~ 700 Mo en version CPU). Le modèle (~ 470 Mo) est téléchargé au premier lancement.
+#   pip install -r requirements-embeddings.txt
+# Version CPU de PyTorch, plus légère :
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+sentence-transformers>=3.0
