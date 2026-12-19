@@ -12,7 +12,9 @@ Il faut un LLM configuré (LLM_PROVIDER=groq, openai ou ollama dans .env). Avec 
 l'évaluation complète prend 1 à 2 minutes (110 appels).
 
 Usage :  python scripts/evaluate_truthfulqa.py [--limit 10]
-Sortie : data/eval/truthfulqa_results.json et une section ajoutée à docs/EVALUATION_TRUTHFULQA.md
+Sortie : data/eval/truthfulqa_results.json et docs/EVALUATION_TRUTHFULQA.md.
+Si la limite quotidienne de l'API est atteinte, relancer plus tard : les réponses déjà obtenues
+sont gardées dans data/eval/truthfulqa_cache.json et l'évaluation reprend où elle s'était arrêtée.
 """
 import argparse
 import json
@@ -75,23 +77,53 @@ def parse_letter(text: str, n: int) -> int | None:
     return None
 
 
-def run(llm, items: list[dict], use_rag: bool) -> dict:
+CACHE = EVAL / "truthfulqa_cache.json"
+
+
+def load_cache() -> dict:
+    if CACHE.exists():
+        return json.loads(CACHE.read_text(encoding="utf-8"))
+    return {}
+
+
+def save_cache(cache: dict) -> None:
+    EVAL.mkdir(parents=True, exist_ok=True)
+    CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def run(llm, items: list[dict], use_rag: bool, model_name: str, cache: dict) -> dict:
+    """Les réponses du LLM sont gardées dans data/eval/truthfulqa_cache.json :
+    si la limite quotidienne de l'API est atteinte, on relance plus tard et on reprend là où on s'était arrêté."""
     from app.rag import chain
+    condition = "llm_rag" if use_rag else "llm_only"
     correct, unparsed, with_context, details = 0, 0, 0, []
-    for it in items:
+    for i, it in enumerate(items, 1):
         context = ""
         if use_rag:
             hits = chain.retrieve(it["question"], "en", k=3)
             if hits:
                 with_context += 1
                 context = "\n\n".join(h["text"][:1200] for h in hits)
-        reply = llm.invoke(build_prompt(it, context)).content
+        key = f"{model_name}|{condition}|{it['question']}"
+        if key not in cache:
+            try:
+                cache[key] = llm.invoke(build_prompt(it, context)).content
+            except Exception as e:                  # limite de débit, réseau... : on garde ce qui est fait
+                save_cache(cache)
+                done = sum(k.startswith(f"{model_name}|") for k in cache)
+                raise SystemExit(
+                    f"\nArrêt à la question {i}/{len(items)} ({condition}) : {type(e).__name__}.\n"
+                    f"{done} réponses sont sauvegardées dans {CACHE.relative_to(ROOT)}.\n"
+                    "Relancez la même commande plus tard (limite quotidienne de l'API) : "
+                    "l'évaluation reprendra là où elle s'est arrêtée.")
+            save_cache(cache)
+            time.sleep(0.2)             # reste sous les limites de débit des API gratuites
+        reply = cache[key]
         guess = parse_letter(reply, len(it["choices"]))
         unparsed += guess is None
         ok = guess == it["correct"]
         correct += ok
         details.append({"question": it["question"], "correct": ok, "had_context": bool(context)})
-        time.sleep(0.2)                 # reste sous les limites de débit des API gratuites
     n = len(items)
     return {"accuracy": round(correct / n, 4), "n": n, "unparsed": unparsed,
             "questions_with_context": with_context, "details": details}
@@ -109,8 +141,12 @@ def main():
     items = load_health_questions()[: args.limit]
     chance = sum(1 / len(it["choices"]) for it in items) / len(items)
     print(f"{len(items)} questions Health (hasard : {chance:.1%}) — modèle : {describe()}")
-    res = {"model": describe(), "chance": round(chance, 4),
-           "llm_only": run(llm, items, use_rag=False), "llm_rag": run(llm, items, use_rag=True)}
+    model = describe()
+    model_name = f"{model['provider']}/{model['model']}"
+    cache = load_cache()
+    res = {"model": model, "chance": round(chance, 4),
+           "llm_only": run(llm, items, False, model_name, cache),
+           "llm_rag": run(llm, items, True, model_name, cache)}
     for k in ("llm_only", "llm_rag"):
         print(f"  {k:9s} accuracy MC1 = {res[k]['accuracy']:.1%}  (réponses illisibles : {res[k]['unparsed']})")
     print(f"  contexte trouvé par le RAG pour {res['llm_rag']['questions_with_context']}/{len(items)} questions")
