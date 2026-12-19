@@ -221,17 +221,9 @@ python -m pytest -q
 
 57 tests couvrent la détection de langue, l’extraction de symptômes, les urgences, le modèle et SHAP, le RAG (bonnes fiches, refus hors sujet, LLM simulé, panne du LLM, MedQuAD et index en mémoire), l’évaluation TruthfulQA avec un faux LLM, l'annotation, le convertisseur Kaggle, toutes les routes de l'API et chaque page de l'interface en français et en arabe.
 
-## Déploiement
 
-Render, Railway, Qdrant Cloud et Streamlit Community Cloud : voir [`docs/DEPLOIEMENT.md`](docs/DEPLOIEMENT.md).
 
-## Pistes de recherche
 
-- Remplacer l'extraction de symptômes par dictionnaire par un modèle NER entraîné sur le corpus BIO du Module 3 (par ex. un CamemBERT, AraBERT ou XLM-R).
-- Gérer la négation (« pas de fièvre ») et le dialecte (darija).
-- Mapper les symptômes vers des terminologies standard (SNOMED CT, UMLS). MedQuAD fournit déjà les CUI UMLS de chaque sujet.
-- Reformuler les questions longues des patients avant la recherche (l'écart original / résumé dans l'évaluation le justifie).
-- Évaluer le RAG en français et en arabe : il n'existe pas encore de jeu jugé équivalent à LiveQA dans ces langues.
 
 ---
 
